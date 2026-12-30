@@ -1,5 +1,8 @@
 # Printing & Bindery page
 
+> [!IMPORTANT]
+> **The navbar and the footer are exactly the same as on the [lagrinding.com](https://lagrinding.com/) homepage.** Don't rebuild them, just copy and paste them from there.
+
 This page replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/printing-and-bindery/) and shows all 496 Printing & Bindery products of the shop.
 
 ### 👉 [See the page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
