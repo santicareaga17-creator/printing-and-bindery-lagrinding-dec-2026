@@ -1,6 +1,6 @@
 # Printing & Bindery page
 
-One page for **L.A. Grinding + Arizona Grinding**. It replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/printing-and-bindery/) and shows all 496 Printing & Bindery products of the shop.
+This page replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/printing-and-bindery/) and shows all 496 Printing & Bindery products of the shop.
 
 ### 👉 [See the page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
 
