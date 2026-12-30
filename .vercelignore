@@ -1,9 +1,9 @@
-.claude
-src
-build.py
-tools
-docs
-README.md
-CREDITS.md
-LICENSE
+/.claude
+/src
+/build.py
+/tools
+/docs
+/README.md
+/CREDITS.md
+/LICENSE
 site/**/README.md
