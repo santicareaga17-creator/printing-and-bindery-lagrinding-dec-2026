@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **The navbar and the footer are exactly the same as on the [lagrinding.com](https://lagrinding.com/) homepage.** Don't rebuild them, just copy and paste them from there.
 
-This page replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/printing-and-bindery/) and shows all 496 Printing & Bindery products of the shop.
+This page replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/printing-and-bindery/) and shows all 496 Printing & Bindery products of the shop. **Once this one is live, delete the old page.**
 
 ### 👉 [See the page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
 
@@ -116,5 +116,6 @@ Both are free and load from Google Fonts. If they fail, the page uses Arial.
 - [ ] Connect the Google reviews. These three are typed in.
 - [ ] Get real photos for the 68 products marked `representative_photo`, and for the cutting sticks (3D images).
 - [ ] Do not upload `reused/lagrinding-theme/`. The site already has it.
+- [ ] Last step: once this page is live, delete the old Printing & Bindery page.
 
 <sub>The page also opens one inner page, [Folder Parts](https://la-grinding-printing-bindery.vercel.app/folder-and-printing-press-parts/), built with the same code. · [Credits](CREDITS.md) · [License](LICENSE): all rights reserved, L.A. Grinding Company.</sub>
