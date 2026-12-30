@@ -4,7 +4,9 @@ One page for **L.A. Grinding + Arizona Grinding**. It replaces [lagrinding.com/p
 
 ### 👉 [See the page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
 
-<img src="docs/screenshots/printing-and-bindery-desktop.jpg" height="420" alt="The page on a computer"> <img src="docs/screenshots/printing-and-bindery-mobile.jpg" height="420" alt="The page on a phone">
+<a href="https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/"><img src="docs/screenshots/first-screen-desktop.jpg" height="400" alt="Top of the page on a computer"> <img src="docs/screenshots/first-screen-mobile.jpg" height="400" alt="Top of the page on a phone"></a>
+
+Full page: [computer](docs/screenshots/printing-and-bindery-desktop.jpg) · [phone](docs/screenshots/printing-and-bindery-mobile.jpg)
 
 ## Where is...
 
@@ -25,6 +27,7 @@ One page for **L.A. Grinding + Arizona Grinding**. It replaces [lagrinding.com/p
 
 | Code | |
 |---|---|
+| Colors and fonts | [Brand](#brand) |
 | Find the code of any section | [page sections](docs/page-sections.md) |
 | Page content | [build.py](build.py) |
 | Product list | [src/products.json](src/products.json) |
@@ -43,7 +46,7 @@ One page for **L.A. Grinding + Arizona Grinding**. It replaces [lagrinding.com/p
 | Where a Technical Data button goes | `TECH` in `build.py` |
 | A category link in the left menu | `src/shop-categories.json` |
 | The 5% and 10% discounts | `PROMO` in `build.py` |
-| Colors | First line of `printing-bindery.css` |
+| Colors | First line of `printing-bindery.css`, see [Brand](#brand) |
 
 Never edit `index.html`. Step 2 writes it again.
 
@@ -61,7 +64,41 @@ vercel --prod
 
 Pushing to GitHub does not update the page. Do both.
 
-## Design rules
+## Brand
+
+### Colors
+
+| | Color | Hex | CSS name | Used for |
+|---|---|---|---|---|
+| <img src="docs/brand/navy.svg" width="72" alt="Navy"> | Navy | `#0B2A4A` | `--navy` | Titles, Shop Now and Technical Data buttons |
+| <img src="docs/brand/dark-navy.svg" width="72" alt="Dark navy"> | Dark navy | `#071F36` | `--deep` | Express Shop Now button, text on gray buttons |
+| <img src="docs/brand/orange.svg" width="72" alt="Orange"> | Orange | `#F04E32` | `--or` | Highlights, lines under titles, border of a card on hover |
+| <img src="docs/brand/button-orange.svg" width="72" alt="Button orange"> | Button orange | `#D9421F` | - | Any button on hover or tap, 5% / 10% OFF tags |
+| <img src="docs/brand/menu-orange.svg" width="72" alt="Menu orange"> | Menu orange | `#EC5238` | - | Left menu titles and checked boxes |
+| <img src="docs/brand/link-orange.svg" width="72" alt="Link orange"> | Link orange | `#C93A20` | - | Text links, and product names on hover |
+| <img src="docs/brand/gray-gradient.svg" width="72" alt="Gray gradient"> | Gray gradient | `#C0C0C0` → `#D9D9D9` | `--gray` | Express Delivery bar, offer and Show More buttons |
+| <img src="docs/brand/button-gray.svg" width="72" alt="Button gray"> | Button gray | `#E1E4E8` | - | Request a Quote button |
+| <img src="docs/brand/border-gray.svg" width="72" alt="Border gray"> | Border gray | `#CFD3D8` | `--line` | Card borders |
+| <img src="docs/brand/page-gray.svg" width="72" alt="Page gray"> | Page gray | `#F2F2F3` | `--page` | Page background |
+| <img src="docs/brand/text.svg" width="72" alt="Text"> | Text | `#1D1F20` | `--ink` | Main text |
+| <img src="docs/brand/soft-text.svg" width="72" alt="Soft text"> | Soft text | `#5A6470` | `--mut` | Small text: model number, notes |
+| <img src="docs/brand/charcoal.svg" width="72" alt="Charcoal"> | Charcoal | `#232323` | - | Paper Knives section |
+| <img src="docs/brand/white.svg" width="72" alt="White"> | White | `#FFFFFF` | - | Cards, text on dark |
+
+The ones with a CSS name are in the first line of [printing-bindery.css](site/assets/css/printing-bindery.css): change it there and it changes everywhere that name is used.
+
+### Fonts
+
+<img src="docs/brand/fonts.png" width="760" alt="Barlow Condensed and Barlow samples">
+
+| Font | Used for | Weights |
+|---|---|---|
+| [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) | Titles, card names, banners. Almost always in capitals | 600, 700, 800, 900, and 800 italic for Express Delivery |
+| [Barlow](https://fonts.google.com/specimen/Barlow) | Text, product names, card buttons, left menu | 400, 500, 600, 700, 900 |
+
+Both are free and load from Google Fonts. If they fail, the page uses Arial.
+
+### Rules
 
 - Navy and gray. Orange only on hover or tap, and on a few highlights such as 5% / 10% OFF.
 - Machine brands are text only. Never their logos.
