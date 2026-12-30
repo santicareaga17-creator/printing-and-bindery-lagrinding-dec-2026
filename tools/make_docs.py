@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 R = pathlib.Path(__file__).resolve().parent.parent
 LINKS, SITE = R/'docs/links', R/'site'
 LIVE = 'https://la-grinding-printing-bindery.vercel.app'
+RAW = 'https://raw.githubusercontent.com/santicareaga17-creator/printing-and-bindery-lagrinding-dec-2026/main/site'  # opens the image file itself
 PAGES = {'printing-and-bindery': 'Printing & Bindery', 'folder-and-printing-press-parts': 'Folder Parts - Baumfolder, MBO and Stahl'}
 P = json.loads((R/'src/products.json').read_text())
 HTML = {s: (SITE/s/'index.html').read_text() for s in PAGES}
@@ -117,8 +118,8 @@ for g in dict.fromkeys(r[0] for r in shell): out += [f'## {md(g)}', '', table(['
 
 # ---------------------------------------------------------------- 3. products
 cats = collections.Counter(p['category'] for p in P)
-write_csv('products.csv', ['category', 'part family', 'product', 'model number', 'brand', 'shop page', 'image file', 'representative photo'],
-          [(p['category'], p['family'] or '', p['name'], p['sku'], p['brand'], p['url'], 'site' + p['image'], 'yes' if p['representative_photo'] else '') for c in cats for p in P if p['category'] == c])
+write_csv('products.csv', ['category', 'part family', 'product', 'model number', 'brand', 'shop page', 'image file', 'final image', 'original image', 'representative photo'],
+          [(p['category'], p['family'] or '', p['name'], p['sku'], p['brand'], p['url'], 'site' + p['image'], RAW + p['image'], p['image_source'] or '', 'yes' if p['representative_photo'] else '') for c in cats for p in P if p['category'] == c])
 out = ['# Products and where they go', AUTO, f'All **{len(P)}** Printing & Bindery products of the lagrinding.com shop. Spreadsheet with full addresses: [products.csv](products.csv). Data the pages are built from: [`src/products.json`](../../src/products.json).', '',
        'On every product card:', '', table(['Element', 'Goes to'], [('Photo, product name, **Shop Now**', 'The product page in the shop (column *Shop page*)'), ('**Request a Quote**', 'The quote pop-up, pre-filled with the product name and its model number')]),
        '## Categories', '', table(['Category', 'Products', 'Photos'], [(f'[{md(c)}](#{slug(c)})', n, f'[folder](../../site/assets/products/{slug(c)}/)') for c, n in cats.most_common()])]
@@ -127,7 +128,7 @@ for c, n in cats.most_common():
     for f in dict.fromkeys(p['family'] for p in P if p['category'] == c):
         ps = [p for p in P if p['category'] == c and p['family'] == f]
         if f: out += [f'### {md(f)}', '']
-        out += [table(['Product', 'Model#', 'Shop page', 'Photo'], [(md(p['name']), f'`{p["sku"]}`', f'[{p["url"].split("/product/")[-1].strip("/")}]({p["url"]})', f'[view](../../site{p["image"]})') for p in ps])]
+        out += [table(['Product', 'Model#', 'Shop page', 'Photo'], [(md(p['name']), f'`{p["sku"]}`', f'[{p["url"].split("/product/")[-1].strip("/")}]({p["url"]})', f'[final]({RAW}{p["image"]})' + (f' · [original]({p["image_source"]})' if p['image_source'] else '')) for p in ps])]
 (LINKS/'products.md').write_text('\n'.join(out))
 
 # ---------------------------------------------------------------- 4. left menu
@@ -183,8 +184,8 @@ for d in [x for x in sorted(A.rglob('*')) if x.is_dir()]:
             src = s.get('source') or next((p['image_source'] for p in ps if p['image_source']), ''); edit = s.get('edit') or ('background removed' if ps and f.suffix == '.webp' and not src.endswith('.webp') else '')
             use = (', '.join(f'[`{p["sku"]}`]({p["url"]})' for p in ps[:6]) + (f' and {len(ps) - 6} more' if len(ps) > 6 else '')) if ps else where(a)
             assert src, f'no source for {a}: add it to src/asset-sources.json'
-            body.append((f'<img src="{urllib.parse.quote(f.name)}" width="80" alt="">', f'`{f.name}`', use, (f'[original]({src})' if src.startswith('http') else src) + (f'<br>{edit}' if edit else '')))
-        out += [table(['Preview', 'File', 'Products that use it' if fam and rel != 'products/category-cards' else 'Used on', 'Source'], body)]
+            body.append((f'<img src="{urllib.parse.quote(f.name)}" width="80" alt="">', f'`{f.name}`', use, f'[final {f.suffix[1:]}]({RAW}{urllib.parse.quote(a)})' + (f'<br>{edit}' if edit else ''), f'[original]({src})' if src.startswith('http') else src))
+        out += [table(['Preview', 'File', 'Products that use it' if fam and rel != 'products/category-cards' else 'Used on', 'Final image', 'Original'], body)]
     (d/'README.md').write_text('\n'.join(out))
 used = {a for a in re.findall(r'/assets/[^\s"\'()?,&]+\.\w+', ''.join(HTML.values()) + CSS)}
 missing = [a for a in used if not (SITE/a[1:]).is_file()]
