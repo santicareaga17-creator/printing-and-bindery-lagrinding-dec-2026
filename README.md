@@ -7,6 +7,8 @@ This page replaces [lagrinding.com/printing-and-bindery](https://lagrinding.com/
 
 ### 👉 [See the page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
 
+# Vercel URL: [la-grinding-printing-bindery.vercel.app](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/)
+
 <a href="https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/"><img src="docs/screenshots/first-screen-desktop.jpg" height="400" alt="Top of the page on a computer"> <img src="docs/screenshots/first-screen-mobile.jpg" height="400" alt="Top of the page on a phone"></a>
 
 Full page: [computer](docs/screenshots/printing-and-bindery-desktop.jpg) · [phone](docs/screenshots/printing-and-bindery-mobile.jpg)
