@@ -1,0 +1,222 @@
+{
+ "/assets/home-banners/express-delivery/smart-drum.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2023/10/LAG-item.jpg",
+  "edit": "background removed, tilted"
+ },
+ "/assets/home-banners/help-banners/have-a-question-background.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/03/granulators-slide-bg02v2.jpg",
+  "edit": "cropped, enlarged and sharpened, print pattern removed"
+ },
+ "/assets/home-banners/help-banners/not-sure-which-part-fits.webp": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": "from the homepage services block"
+ },
+ "/assets/home-banners/hero/folder-parts.jpg": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/05/LA-stahl-bottom.jpg",
+  "edit": ""
+ },
+ "/assets/home-banners/hero/printing-and-bindery.jpg": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/05/la-grinding-printing-hdr.jpg",
+  "edit": ""
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-background.jpg": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": "cropped from the metal plate of the homepage hero"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b43.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B43.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b44.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B44.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b56.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B56.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b60.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B60.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b62.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B62.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b67.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B67.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b701.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B701.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/bulk-orders-bolt-b705.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/B705.jpeg",
+  "edit": "background removed"
+ },
+ "/assets/home-banners/promo-carousel/express-delivery-paper-knives.webp": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": "from the homepage category card"
+ },
+ "/assets/home-banners/promo-carousel/visit-us-burbank-desktop.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/10/lag-slide-06.webp",
+  "edit": "cropped, background smoothed"
+ },
+ "/assets/home-banners/promo-carousel/visit-us-burbank-mobile.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/10/lag-slide-06.webp",
+  "edit": "portrait crop"
+ },
+ "/assets/home-banners/promo-carousel/visit-us-phoenix-desktop.webp": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": "homepage \"Visit Us!\" slide, cropped, background smoothed"
+ },
+ "/assets/home-banners/promo-carousel/visit-us-phoenix-mobile.webp": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": "homepage \"Visit Us!\" slide, portrait crop"
+ },
+ "/assets/icons-and-ui/flaticons/favicon-100x100.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/01/favicon-100x100.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-construction.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-construction-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-corrugated.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-corrugated-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-food.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-food-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-icerink.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-icerink-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-metal.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-metal-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-plastic.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-plastic-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-printing.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-printing-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-recycling.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-recycling-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-treecare.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-treecare-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/flaticons/menu-woodworking.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lag-menu-woodworking-icon.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/support/flag-us.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/10/lag-flag-us.png",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/support/google-g.svg": {
+  "source": "https://cdn.trustindex.io/assets/platform/Google/icon.svg",
+  "edit": ""
+ },
+ "/assets/icons-and-ui/support/saw-blade-orange.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/09/lagrinding-blade-orange-icon.png",
+  "edit": ""
+ },
+ "/assets/logos/arizona-grinding-logo-black.png": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": ""
+ },
+ "/assets/logos/arizona-grinding-logo-white.png": {
+  "source": "https://github.com/santicareaga17-creator/arizona-grinding-dec-2026-santiago-careaga",
+  "edit": ""
+ },
+ "/assets/logos/la-grinding-and-arizona-grinding-white-300w.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2025/12/logo-la-arizona-grinding-300x100.webp",
+  "edit": ""
+ },
+ "/assets/logos/la-grinding-and-arizona-grinding-white.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2025/12/logo-la-arizona-grinding.webp",
+  "edit": ""
+ },
+ "/assets/logos/la-grinding-logo-white.png": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/02/ftr-logo.png",
+  "edit": ""
+ },
+ "/assets/products/category-cards/bindery-supplies.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/05/la-grinding-aerosol_sprays.jpg",
+  "edit": "background removed"
+ },
+ "/assets/products/category-cards/cutting-sticks.webp": {
+  "source": "made for this page",
+  "edit": "3D render, not a photo of the product"
+ },
+ "/assets/products/category-cards/stitcher-heads.webp": {
+  "source": "https://collections.museumsvictoria.com.au/items/715245",
+  "edit": "Museums Victoria, CC BY 4.0: cropped, background removed. Credit required, see CREDITS.md"
+ },
+ "/assets/products/category-cards/stitching-wire-despooling.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2023/10/LAG-item.jpg",
+  "edit": "background removed"
+ },
+ "/assets/products/category-cards/stitching-wire.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2023/10/la-grinding-stitching-wire-spool.jpg",
+  "edit": "background removed"
+ },
+ "/assets/products/cutting-sticks/cutting-stick-clear.webp": {
+  "source": "made for this page",
+  "edit": "3D render, not a photo of the product"
+ },
+ "/assets/products/cutting-sticks/cutting-stick-grey.webp": {
+  "source": "made for this page",
+  "edit": "3D render, not a photo of the product"
+ },
+ "/assets/products/cutting-sticks/cutting-stick-red.webp": {
+  "source": "made for this page",
+  "edit": "3D render, not a photo of the product"
+ },
+ "/assets/products/paper-knives/paper-knives.webp": {
+  "source": "https://lagrinding.com/",
+  "edit": "L.A. Grinding service photo, background removed"
+ },
+ "/assets/reused/lagrinding-pages/footer-credit-jast-media.png": {
+  "source": "https://lagrinding.com/wp-content/themes/jm-understrap-child/assets/dist/img/jast-media-logo-white.png",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/image002.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/05/image002.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/lag-bottom01.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/05/lag-bottom01.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/lag-bottom02.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/05/lag-bottom02.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/lag-bottom04.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/05/lag-bottom04.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/lag-bottom05.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2026/05/lag-bottom05.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/map-service.webp": {
+  "source": "https://lagrinding.com/wp-content/uploads/2025/12/map-service.webp",
+  "edit": ""
+ },
+ "/assets/reused/lagrinding-pages/printing-press-rollers.jpg": {
+  "source": "https://lagrinding.com/wp-content/uploads/2022/05/lag-rollers.jpg",
+  "edit": ""
+ }
+}
