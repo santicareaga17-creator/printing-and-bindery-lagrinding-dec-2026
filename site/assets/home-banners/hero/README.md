@@ -1,6 +1,6 @@
 # Hero banners
 
-Full-width photo at the top of each page.
+Photo at the top of the page.
 
 | Preview | File | Used on | Final image | Original |
 |---|---|---|---|---|

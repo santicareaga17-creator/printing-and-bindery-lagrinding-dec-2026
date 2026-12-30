@@ -1,6 +1,6 @@
 # Reused from existing pages
 
-Files that already existed on lagrinding.com and are used here **unchanged**. Do not edit them: our own styles go in `../css/printing-bindery.css`, which loads last.
+Files from lagrinding.com, **unchanged**. Do not edit them. Our styles are in `../css/printing-bindery.css`.
 
 | Folder | Files |
 |---|---|

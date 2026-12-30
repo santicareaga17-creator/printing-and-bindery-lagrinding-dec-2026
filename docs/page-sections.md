@@ -1,54 +1,39 @@
-# Page sections: where is the code for...
+# Page sections
 
-Look up what you see on the page, then go to the function in [`build.py`](../build.py), the classes in [`printing-bindery.css`](../site/assets/css/printing-bindery.css) and the images folder.
+The [page](https://la-grinding-printing-bindery.vercel.app/printing-and-bindery/) from top to bottom. Search the name in [`build.py`](../build.py), or the class in [`printing-bindery.css`](../site/assets/css/printing-bindery.css).
 
-## Both pages
-
-| Section | `build.py` | CSS classes | Images |
+| Section | In `build.py` | CSS class | Images |
 |---|---|---|---|
-| Header, slide-out menu, footer, pop-ups | `page()`, markup in `src/lagrinding-shell.json` | live theme | `logos/`, `icons-and-ui/flaticons/` |
-| Hero banner | `hero()` | `tc-hero`, `.hd-hero` | `home-banners/hero/` |
-| Express Delivery 2-Day bar | `EXPRESS` | `.hd-express` | `home-banners/express-delivery/` |
-| Left menu | `side()`, groups in `GROUPS` | `.hd-side` | none |
-| Product list, sort, Show more | `listing()`, order in `featured()` | `.hd-list`, `.hd-grid` | none |
-| Product card | `card()` | `.hd-p` | `products/<category>/` |
-| Quote button anywhere | `quote()` | `.hd-btn` | none |
+| Header and slide-out menu | `src/lagrinding-shell.json` | lagrinding.com theme | [logos](../site/assets/logos/), [flaticons](../site/assets/icons-and-ui/flaticons/) |
+| Hero banner | `hero()` | `.hd-hero` | [hero](../site/assets/home-banners/hero/) |
+| Express Delivery 2-Day | `EXPRESS` | `.hd-express` | [express-delivery](../site/assets/home-banners/express-delivery/) |
+| OEM Compatible | `STRIP`, `oem()` | `.hd-oem` | [support](../site/assets/icons-and-ui/support/) |
+| Left menu | `side()`, `GROUPS` | `.hd-side` | - |
+| Offers carousel | `PROMO`, `off()`, `visit()` | `.hd-promo` | [promo-carousel](../site/assets/home-banners/promo-carousel/) |
+| Not sure which part fits? | end of `PROMO` | `.hd-ask` | [help-banners](../site/assets/home-banners/help-banners/) |
+| Shop Parts by Brand | `brands` | `.hd-c` | [products](../site/assets/products/) |
+| Bindery & Bookbinding Supplies | `ORIG`, `GO`, `TECH` | `.hd-c--q`, `.hd-tech` | [category-cards](../site/assets/products/category-cards/) |
+| Shop by Category | `kinds`, `kimg()` | `.hd-c--s` | [products](../site/assets/products/) |
+| Reviews | `REVIEWS`, `review()` | `.hd-rev` | [support](../site/assets/icons-and-ui/support/) |
+| All products | `listing()`, `card()` | `.hd-list`, `.hd-p` | [products](../site/assets/products/) |
+| Paper Knives by maker | `MAKERS`, `maker()` | `.hd-knives` | - |
+| Footer and pop-ups | `src/lagrinding-shell.json` | lagrinding.com theme | [lagrinding-pages](../site/assets/reused/lagrinding-pages/) |
 
-## Printing & Bindery
+Inner page Folder Parts: tabs are `TABS` (`.hd-tabs`), part family cards are `FAM` and `fam()`.
 
-| Section | `build.py` | CSS classes | Images |
-|---|---|---|---|
-| OEM Compatible strip (text only, no maker logos) | `STRIP`, `oem()` | `.hd-oem` | `icons-and-ui/support/` |
-| Offers carousel: bulk, express, Visit us x2 | `PROMO`, `off()`, `visit()` | `.hd-promo`, `.hd-deal` | `home-banners/promo-carousel/` |
-| Not sure which part fits? | end of `PROMO` | `.hd-ask` | `home-banners/help-banners/` |
-| Shop Parts by Brand | `brands` | `.hd-c` | `products/` |
-| Bindery & Bookbinding Supplies | `ORIG` cards, `GO` card link, `TECH` Technical Data link | `.hd-c--q`, `.hd-tech` | `products/category-cards/` |
-| Shop by Category | `kinds`, `kimg()` | `.hd-c--s` | `products/` |
-| Reviews from customers | `REVIEWS`, `review()`, `reviews()` | `.hd-rev` | `icons-and-ui/support/google-g.svg` |
-| Paper Knives by maker | `MAKERS`, `IN_SHOP`, `maker()` | `.hd-knives` | none |
+## How the filters work
 
-## Folder Parts
+Each product card has these attributes. The left menu compares them.
 
-| Section | `build.py` | CSS classes | Images |
-|---|---|---|---|
-| Tabs: Baumfolder, Rollers, Slitters, Stahl | `TABS` | `.hd-tabs` | `reused/lagrinding-pages/` |
-| Part family cards | `FAM`, `fam()` | `.hd-c--s` | `products/folder-parts/<family>/` |
-
-## Behavior: [`printing-bindery.js`](../site/assets/js/printing-bindery.js)
-
-One file, no framework: filters and sorting, phone drawer, carousels, the Slitters video (loads when its tab opens) and the quote pop-up pre-fill.
-
-Filters read `data-*` attributes on each product card:
-
-| Attribute | `products.json` field | Left menu group |
+| Left menu group | Attribute | In `products.json` |
 |---|---|---|
-| `data-c` | `category` + `shop_categories` | Categories |
-| `data-g` | `family` | Part Family |
-| `data-h` | `machine` | Compatible Machine |
-| `data-o` | `models` | Compatible Machine Models |
-| `data-i` | `industry` | Industry |
-| `data-b` | `brand` | Brand |
-| `data-t` | `type` | Product Type |
-| `data-m` | `material` | Material |
+| Categories | `data-c` | `category`, `shop_categories` |
+| Part Family | `data-g` | `family` |
+| Compatible Machine | `data-h` | `machine` |
+| Compatible Machine Models | `data-o` | `models` |
+| Industry | `data-i` | `industry` |
+| Brand | `data-b` | `brand` |
+| Product Type | `data-t` | `type` |
+| Material | `data-m` | `material` |
 
-Any link with `data-set="b:Polar"` scrolls to the list and applies that filter.
+To link to a filtered list, add the attribute and value: `data-set="b:Polar"`.
